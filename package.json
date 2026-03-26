@@ -1,0 +1,39 @@
+{
+  "name": "mppx-rate-limit",
+  "version": "1.0.0",
+  "description": "Rate limiting middleware for MPP (Machine Payments Protocol). Control request volume per session with configurable limits and strategies.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mpp",
+    "machine-payments-protocol",
+    "rate-limiting",
+    "middleware",
+    "tempo"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_GITHUB/mppx-rate-limit"
+  },
+  "peerDependencies": {
+    "mppx": "^0.4.9"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
